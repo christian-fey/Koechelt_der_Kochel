@@ -1,9 +1,9 @@
 {
-  "created_utc": "2026-12-10T10:24:04Z",
+  "created_utc": "2026-12-11T05:52:28Z",
   "forecast": [
     {
       "day": "2026-12-11",
-      "foehn_probability_pct": 10.3
+      "foehn_probability_pct": 5.2
     },
     {
       "day": "2026-12-10",
